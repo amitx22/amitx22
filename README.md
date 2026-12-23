@@ -124,14 +124,23 @@ X
 <img src="https://skillicons.dev/icons?i=fastapi" width="55"/><br>FastAPI
 </td>
 
+
+
 <td align="center">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=api" width="55"/><br>REST API
+  <img src="https://cdn.simpleicons.org/fastapi/009688" width="55" alt="REST API"/>
+  <br/>
+  REST API
 </td>
 
-<td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=jwt" width="55"/><br>JWT</td>
-
+<td align="center">
+  <img src="https://cdn.simpleicons.org/jsonwebtokens/000000" width="55" alt="JWT"/>
+  <br/>
+  JWT
+</td>
 </tr>
 </table>
+
+
 
 ---
 
@@ -190,25 +199,27 @@ X
 
 ## 📊 Data Engineering & Analytics
 
+
 <table>
 <tr>
 <td align="center">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=kafka" width="55"/><br>Kafka
+<img src="https://cdn.simpleicons.org/apachekafka/231F20" width="55" alt="Kafka"/><br/>Kafka
 </td>
 
 <td align="center">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pandas" width="55"/><br>Pandas
+<img src="https://cdn.simpleicons.org/pandas/150458" width="55" alt="Pandas"/><br/>Pandas
 </td>
 
 <td align="center">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=numpy" width="55"/><br>NumPy
+<img src="https://cdn.simpleicons.org/numpy/013243" width="55" alt="NumPy"/><br/>NumPy
 </td>
 
 <td align="center">
-<img src="https://skillicons.dev/icons?i=postgres" width="55"/><br>PostgreSQL
+<img src="https://skillicons.dev/icons?i=postgres" width="55" alt="PostgreSQL"/><br/>PostgreSQL
 </td>
 </tr>
 </table>
+
 
 ---
 
@@ -233,7 +244,7 @@ X
 </td>
 
 <td align="center">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter" width="55"/><br>Jupyter
+<img src="https://cdn.simpleicons.org/jupyter/F37626" width="55" alt="Jupyter"/><br/>Jupyter
 </td>
 </tr>
 </table>
